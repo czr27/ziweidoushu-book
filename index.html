@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>紫微斗数快查</title>
+    <meta name="description" content="紫微斗数星曜快查：十四正曜、六吉六煞、四化、推算与十二宫方位脏腑。数据 JSON 与 UI 分离。" />
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body>
+    <div class="layout" id="app">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-mark">天纪 · 全书</div>
+          <h1>紫微快查</h1>
+          <p>星曜 · 推算 · 方位脏腑</p>
+        </div>
+        <input id="search" class="search" type="search" placeholder="搜索星曜…" autocomplete="off" />
+        <nav class="nav" id="nav" aria-label="目录"></nav>
+      </aside>
+      <main class="main" id="content"></main>
+    </div>
+    <button class="mobile-toggle" id="mobileToggle" type="button">目录</button>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

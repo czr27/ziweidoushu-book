@@ -1,0 +1,203 @@
+{
+  "orderClockwiseFromZi": ["子", "丑", "寅", "卯", "辰", "巳", "午", "未", "申", "酉", "戌", "亥"],
+  "palaceNamesLifeOrder": ["命宫", "兄弟宫", "夫妻宫", "子女宫", "财帛宫", "疾厄宫", "迁移宫", "交友宫", "官禄宫", "田宅宫", "福德宫", "父母宫"],
+  "sanfangSizheng": {
+    "definition": "以本宫为基准：对宫为四正之一；再取地支三合另两宫，合称三方；本宫+对宫+三合两宫共四宫，曰三方四正。",
+    "lifeKey": {
+      "命宫": ["命宫", "财帛宫", "官禄宫", "迁移宫"],
+      "note": "倪海厦《天纪》：批命先定命宫三方四正——命、财帛、官禄、迁移。"
+    },
+    "branchTriads": {
+      "申子辰": "水局",
+      "寅午戌": "火局",
+      "巳酉丑": "金局",
+      "亥卯未": "木局"
+    },
+    "sources": ["ni-tianji", "zhishu-quanshu"]
+  },
+  "branches": [
+    {
+      "branch": "子",
+      "direction": "正北",
+      "compassNote": "子午卯酉四正之一",
+      "zangfu": "胆",
+      "meridian": "足少阳胆经",
+      "bodyPart": "生殖、头部相关（视具体星象）",
+      "liuzhu": "子时·胆",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "branch": "丑",
+      "direction": "东北偏北",
+      "compassNote": "艮位之间",
+      "zangfu": "肝",
+      "meridian": "足厥阴肝经",
+      "bodyPart": "膀胱区、下部",
+      "liuzhu": "丑时·肝",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "branch": "寅",
+      "direction": "东北偏东",
+      "compassNote": "艮/震之间",
+      "zangfu": "肺",
+      "meridian": "手太阴肺经",
+      "bodyPart": "右足、外科右下肢",
+      "liuzhu": "寅时·肺",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "branch": "卯",
+      "direction": "正东",
+      "compassNote": "卯时正东",
+      "zangfu": "大肠",
+      "meridian": "手阳明大肠经",
+      "bodyPart": "右肋",
+      "liuzhu": "卯时·大肠",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "branch": "辰",
+      "direction": "东南偏东",
+      "compassNote": "巽位之间",
+      "zangfu": "胃",
+      "meridian": "足阳明胃经",
+      "bodyPart": "右胸",
+      "liuzhu": "辰时·胃",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "branch": "巳",
+      "direction": "东南偏南",
+      "compassNote": "巽/离之间",
+      "zangfu": "脾",
+      "meridian": "足太阴脾经",
+      "bodyPart": "右肩",
+      "liuzhu": "巳时·脾",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "branch": "午",
+      "direction": "正南",
+      "compassNote": "午时正南",
+      "zangfu": "心",
+      "meridian": "手少阴心经",
+      "bodyPart": "头面；心经主先天心疾",
+      "liuzhu": "午时·心",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "branch": "未",
+      "direction": "西南偏南",
+      "compassNote": "坤位之间",
+      "zangfu": "小肠",
+      "meridian": "手太阳小肠经",
+      "bodyPart": "头面",
+      "liuzhu": "未时·小肠",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "branch": "申",
+      "direction": "西南偏西",
+      "compassNote": "坤/兑之间",
+      "zangfu": "膀胱",
+      "meridian": "足太阳膀胱经",
+      "bodyPart": "左肩",
+      "liuzhu": "申时·膀胱",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "branch": "酉",
+      "direction": "正西",
+      "compassNote": "酉时正西",
+      "zangfu": "肾",
+      "meridian": "足少阴肾经",
+      "bodyPart": "左胸",
+      "liuzhu": "酉时·肾",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "branch": "戌",
+      "direction": "西北偏西",
+      "compassNote": "乾位之间",
+      "zangfu": "心包",
+      "meridian": "手厥阴心包经",
+      "bodyPart": "左肋；心包主后天心脏病",
+      "liuzhu": "戌时·心包",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "branch": "亥",
+      "direction": "西北偏北",
+      "compassNote": "乾/坎之间",
+      "zangfu": "三焦",
+      "meridian": "手少阳三焦经",
+      "bodyPart": "左足",
+      "liuzhu": "亥时·三焦",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    }
+  ],
+  "palaceMeanings": [
+    {
+      "name": "命宫",
+      "meaning": "先天命格：长相、性情、行为模式与一生成败总纲。",
+      "sources": ["ni-tianji", "zhishu-quanshu"]
+    },
+    {
+      "name": "兄弟宫",
+      "meaning": "兄弟姐妹缘、同辈助力与竞争。",
+      "sources": ["zhishu-quanshu"]
+    },
+    {
+      "name": "夫妻宫",
+      "meaning": "配偶性情、婚姻状况与相处模式。",
+      "sources": ["zhishu-quanshu", "ni-tianji"]
+    },
+    {
+      "name": "子女宫",
+      "meaning": "子女缘、桃花、创作与下级部属。",
+      "sources": ["zhishu-quanshu"]
+    },
+    {
+      "name": "财帛宫",
+      "meaning": "财源、理财能力；倪师：偏私企、从商之象。",
+      "sources": ["ni-tianji", "zhishu-quanshu"]
+    },
+    {
+      "name": "疾厄宫",
+      "meaning": "身体强弱与病灾倾向。落何地支，依该支脏腑与体位参看；煞星、化忌会入尤须慎。口诀：肺寅大卯胃辰宫，脾巳心午小未中，申胱酉肾心包戌，亥焦子胆丑肝通。",
+      "sources": ["ni-tianji", "ziwu-liuzhu"]
+    },
+    {
+      "name": "迁移宫",
+      "meaning": "外出、远方机遇与在外形象；与命宫对照看出外发展。",
+      "sources": ["ni-tianji", "zhishu-quanshu"]
+    },
+    {
+      "name": "交友宫",
+      "meaning": "朋友、同事、下属（仆役宫）；社交圈子质量。",
+      "sources": ["zhishu-quanshu"]
+    },
+    {
+      "name": "官禄宫",
+      "meaning": "事业、职位、社会地位；倪师：偏公家、从政之象。喜权星、化权。",
+      "sources": ["ni-tianji", "zhishu-quanshu"]
+    },
+    {
+      "name": "田宅宫",
+      "meaning": "祖产、置产吉凶、居住环境。火星主火厄之象，官非星主诉讼之扰（视具体组合）。",
+      "sources": ["ni-tianji", "zhishu-quanshu"]
+    },
+    {
+      "name": "福德宫",
+      "meaning": "精神享受、兴趣、晚年心境与福气。",
+      "sources": ["zhishu-quanshu"]
+    },
+    {
+      "name": "父母宫",
+      "meaning": "父母缘、长辈、上司、学历文书；日月可象父母。",
+      "sources": ["ni-tianji", "zhishu-quanshu"]
+    }
+  ],
+  "chartNote": "排盘宫格以十二地支定位；命宫起于生月生时推得之地支，再逆布其余十一宫。方位与脏腑系于地支，不随宫名移动——疾厄宫在寅则论肺与右足，在辰则论胃。"
+}

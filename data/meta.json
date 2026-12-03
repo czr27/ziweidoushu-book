@@ -1,0 +1,22 @@
+{
+  "title": "紫微斗数快查",
+  "subtitle": "星曜 · 推算 · 十二宫方位脏腑",
+  "version": "1.0.0",
+  "description": "数据与 UI 分离的紫微斗数快查工具。星曜介绍按传统分类（十四正曜北斗/南斗、六吉、六煞、四化等）；星曜推算按安星参数分组。",
+  "dataLayout": {
+    "meta": "data/meta.json",
+    "nav": "data/nav.json",
+    "palaces": "data/palaces.json",
+    "calculation": "data/calculation.json",
+    "sihua": "data/sihua.json",
+    "stars": "data/stars.json",
+    "patterns": "data/patterns.json",
+    "sources": "data/sources.json",
+    "star_initials": "data/star_initials.json"
+  },
+  "notes": [
+    "四化非实体星，依附主星或昌曲辅弼之上，见 calculation 与 sihua。",
+    "宫位影响若需条件，条目中先写 condition 再写 effect。",
+    "三方四正：本宫、对宫、三合两宫，合为四正之会照。"
+  ]
+}

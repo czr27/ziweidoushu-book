@@ -1,0 +1,174 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "title": "总览",
+      "items": [
+        {
+          "id": "overview",
+          "title": "用法说明",
+          "type": "page"
+        },
+        {
+          "id": "sanfang-sizheng",
+          "title": "三方四正",
+          "type": "page"
+        },
+        {
+          "id": "palace-guide",
+          "title": "宫位概括",
+          "type": "page"
+        },
+        {
+          "id": "luck-guide",
+          "title": "大运流年",
+          "type": "page"
+        },
+        {
+          "id": "feixing-guide",
+          "title": "飞星四化",
+          "type": "page"
+        },
+        {
+          "id": "palace-query",
+          "title": "按宫快查",
+          "type": "page"
+        }
+      ]
+    },
+    {
+      "id": "zhengyao",
+      "title": "十四正曜",
+      "children": [
+        {
+          "id": "beidou",
+          "title": "北斗 · 紫微星系",
+          "starIds": [
+            "ziwei",
+            "tianji",
+            "taiyang",
+            "wuqu",
+            "tiantong",
+            "lianzhen"
+          ]
+        },
+        {
+          "id": "nandou",
+          "title": "南斗 · 天府星系",
+          "starIds": [
+            "tianfu",
+            "taiyin",
+            "tanlang",
+            "jumen",
+            "tianxiang",
+            "tianliang",
+            "qisha",
+            "pojun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liuji",
+      "title": "六吉曜",
+      "starIds": [
+        "wenchang",
+        "wenqu",
+        "zuofu",
+        "youbi",
+        "tiankui",
+        "tianyue"
+      ]
+    },
+    {
+      "id": "lisha",
+      "title": "六煞曜",
+      "starIds": [
+        "qingyang",
+        "tuoluo",
+        "huoxing",
+        "lingxing",
+        "dikong",
+        "dijie"
+      ]
+    },
+    {
+      "id": "luma",
+      "title": "禄马",
+      "starIds": [
+        "lucun",
+        "tianma"
+      ]
+    },
+    {
+      "id": "sihua",
+      "title": "四化曜",
+      "starIds": [
+        "hualu",
+        "huaquan",
+        "huake",
+        "huaji"
+      ],
+      "extra": "sihua-table"
+    },
+    {
+      "id": "zayao",
+      "title": "杂曜",
+      "starIds": [
+        "bazuo",
+        "dahao",
+        "enguang",
+        "feilian",
+        "fenggao",
+        "fengge",
+        "guasu",
+        "guchen",
+        "hongluan",
+        "huagai",
+        "jiekong",
+        "jieshen",
+        "longchi",
+        "posui",
+        "santai",
+        "taifu",
+        "tiancai",
+        "tianchu",
+        "tiande",
+        "tianfuza",
+        "tianguan",
+        "tiangui",
+        "tiankong",
+        "tianku",
+        "tianshang",
+        "tianshi",
+        "tianshou",
+        "tianwu",
+        "tianxi",
+        "tianxing",
+        "tianxu",
+        "tianyao",
+        "tianyueza",
+        "xianchi",
+        "xunkong",
+        "yinsha",
+        "yuede"
+      ]
+    },
+    {
+      "id": "calculation",
+      "title": "星曜推算",
+      "type": "page",
+      "fromTable": "data/calculation.json#table"
+    },
+    {
+      "id": "patterns",
+      "title": "特殊成格",
+      "type": "page"
+    },
+    {
+      "id": "palaces",
+      "title": "十二宫 · 方位脏腑",
+      "type": "page"
+    }
+  ]
+}
